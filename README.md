@@ -64,3 +64,5 @@ DB_PASSWORD=
 php artisan serve 
 
 Then open:  http://127.0.0.1:8000
+# Laravel---Movie-Booking-Management-System
+School Projects
